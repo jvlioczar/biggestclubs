@@ -1,16 +1,20 @@
 """Generates every HTML page of the site (PT at the root, EN at /en/). Run: python tools/build.py"""
 import json
+import re
 from html import escape as e
 from pathlib import Path
 from clubs import load, slug, TIERS, FIELDS
 
 ROOT = Path(__file__).parent.parent
 SITE = "https://biggestclubs.biblioverse.org/"
-VER = "2026-10-31-r7"
-UPDATED = "2026-10-31"
+VER = "2026-12-23-r8"
+UPDATED = "2026-12-21"
+LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 CF_TOKEN = '1c9e4bc747a54ee391a2340dd39a858a'
 CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script><!-- End Cloudflare Web Analytics -->'''
 COUNTRIES, CLUBS, _ = load()
+# links para os outros sites de esportes: gerados por biblioverse/_esportes/aplicar.py
+COMUM = json.loads((Path(__file__).parent / "comum.json").read_text(encoding="utf-8"))
 
 T = {
     "pt": dict(
@@ -33,9 +37,9 @@ T = {
         fan_note="Torcida: percentual estimado de torcedores no país, quando disponível.", fan_note_br="Torcida: percentual dos brasileiros que torcem para o clube nas pesquisas Ipsos-Ipec / O Globo (junho de 2025) e AtlasIntel / ge (2025). Clubes fora dessas pesquisas ficam sem número.",
         crit_title="Critérios", crit_page="Critérios do ranking", sort="Ordenar", crit_lead="Cada clube recebe um nível apenas pelos títulos que conquistou. Não há voto nem nota subjetiva.", crit_tiers="Os cinco níveis", crit_tie_h="Como funciona o desempate", crit_tie="Dentro de cada nível, vence quem tem mais títulos na ordem: Mundial, continental, continental menor, liga nacional e copa nacional.",
         crit_notes_h="Como ler os dados",
-        crit_notes=["Cada continente usa suas próprias competições. Nos clubes sauditas, o principal título continental soma a Liga dos Campeões da AFC e a Liga dos Campeões Árabe, no mesmo nível de uma Libertadores ou de uma Liga dos Campeões da UEFA. Por isso o ranking mede o domínio em cada região, sem comparar a força das competições.", "Em \"Mundial\" entram os títulos mundiais de clubes reconhecidos nas referências do projeto, incluindo os da antiga Copa Intercontinental.", "Clubes que apareciam duas vezes, na lista da liga e na da copa, foram unificados e tiveram o nível recalculado.", "As contagens foram atualizadas em 31 de outubro de 2026 com as listas de campeões da Wikipedia. Só contam os troféus já registrados nessas listas."],
-        src_title="Fontes", about_title="Sobre", about_page="Sobre o projeto", about_desc="O que é o Maiores Clubes do Mundo, como os clubes são classificados e outros projetos recomendados sobre esporte.", about_lead="Um ranking dos clubes de futebol pelo que realmente ganharam, país por país e no mundo.", about_body=["O Maiores Clubes do Mundo reúne clubes de 16 países e os classifica em cinco níveis, apenas pelos títulos conquistados: Mundiais, torneios continentais, ligas e copas nacionais.", "O site também traz as maiores seleções masculinas por títulos de Copa do Mundo. A discussão nunca acaba, e é justamente por isso que os critérios e as fontes ficam abertos para quem quiser conferir."], about_how="Como funciona", rec_h="Projetos recomendados", rec_p="Gostou? Conheça também:", src_page="Fontes dos títulos", intro_many="{n} clubes {c} estão neste ranking.", intro_one="1 clube {c} está neste ranking.", intro_top="Mais bem colocado: {x} ({r}º no mundo), com {s} títulos contados.", og_alt="Maiores Clubes do Mundo: clubes classificados por títulos", home_l="Início", src_lead="As contagens de títulos partem de um levantamento próprio, atualizado em 31 de outubro de 2026 com as listas de campeões da Wikipedia. Estas são as referências por país e competição.", src_world="Mundial", src_cont="Continentais",
-        foot_upd="Última atualização:", foot_date="31 de outubro de 2026", foot_by="Projeto criado por", foot_special="Maiores Clubes do Mundo é um projeto especial do", foot_note="Levantamento em revisão contínua. Encontrou um título faltando? A discussão faz parte do futebol.",
+        crit_notes=["Cada continente usa suas próprias competições. Nos clubes sauditas, o principal título continental soma a Liga dos Campeões da AFC e a Liga dos Campeões Árabe, no mesmo nível de uma Libertadores ou de uma Liga dos Campeões da UEFA. Por isso o ranking mede o domínio em cada região, sem comparar a força das competições.", "Em \"Mundial\" entram os títulos mundiais de clubes reconhecidos nas referências do projeto: a antiga Copa Intercontinental (1960–2004), a Copa do Mundo de Clubes da FIFA (incluindo a edição ampliada para 32 clubes desde 2025, apelidada de Super Mundial) e a Copa Intercontinental da FIFA, disputada todo ano desde 2024.", "Clubes que apareciam duas vezes, na lista da liga e na da copa, foram unificados e tiveram o nível recalculado.", "As contagens foram atualizadas em 21 de dezembro de 2026 com as listas de campeões da Wikipedia. Só contam os troféus já registrados nessas listas."],
+        src_title="Fontes", about_title="Sobre", about_page="Sobre o projeto", about_desc="O que é o Maiores Clubes do Mundo, como os clubes são classificados e outros projetos recomendados sobre esporte.", about_lead="Um ranking dos clubes de futebol pelo que realmente ganharam, país por país e no mundo.", about_body=["O Maiores Clubes do Mundo reúne clubes de 16 países e os classifica em cinco níveis, apenas pelos títulos conquistados: Mundiais, torneios continentais, ligas e copas nacionais.", "O site também traz as maiores seleções masculinas por títulos de Copa do Mundo. A discussão nunca acaba, e é justamente por isso que os critérios e as fontes ficam abertos para quem quiser conferir."], about_how="Como funciona", rec_h="Projetos recomendados", src_page="Fontes dos títulos", intro_many="{n} clubes {c} estão neste ranking.", intro_one="1 clube {c} está neste ranking.", intro_top="Mais bem colocado: {x} ({r}º no mundo), com {s} títulos contados.", og_alt="Maiores Clubes do Mundo: clubes classificados por títulos", home_l="Início", src_lead="As contagens de títulos partem de um levantamento próprio, atualizado em 21 de dezembro de 2026 com as listas de campeões da Wikipedia. Estas são as referências por país e competição.", src_world="Mundial", src_cont="Continentais",
+        foot_upd="Última atualização:", foot_date="21 de dezembro de 2026", foot_by="Projeto criado por", foot_special="Maiores Clubes do Mundo é um projeto especial da", foot_note="Levantamento em revisão contínua. Encontrou um título faltando? A discussão faz parte do futebol.", foot_contact="Conte para a gente",
         nf_title="Página não encontrada", nf_p="Essa página saiu de campo.", nf_cta="Voltar ao início",
         crit_desc="Como os clubes são classificados em GOAT, Lenda, Estrela, Coadjuvante e Presente, e como funciona o desempate.", src_desc="As referências usadas para contar os títulos de cada clube, por país e competição.",
         ct_desc="Os maiores clubes {c} por títulos: {n} clubes classificados, com Mundiais, títulos continentais, ligas e copas.", ct_h1="Os maiores clubes {c}",
@@ -60,15 +64,15 @@ T = {
         fan_note="Fans: estimated share of supporters in the country, where available.", fan_note_br="Fans: share of Brazilians who support the club in the Ipsos-Ipec / O Globo (June 2025) and AtlasIntel / ge (2025) surveys. Clubs outside those surveys have no number.",
         crit_title="Criteria", crit_page="Ranking criteria", sort="Sort by", crit_lead="Each club gets a tier purely from the titles it has won. There are no votes or subjective scores.", crit_tiers="The five tiers", crit_tie_h="How ties are broken", crit_tie="Within each tier, the club with more titles comes first, in this order: world, continental, second-tier continental, national league and national cup.",
         crit_notes_h="How to read the data",
-        crit_notes=["Each continent uses its own competitions. For Saudi clubs, the top continental count adds the AFC Champions League and the Arab Club Champions Cup, at the same level as a Libertadores or a UEFA Champions League, so the ranking measures dominance in each region without comparing the strength of the competitions.", "\"World\" covers the club world titles recognised in the project's references, including the former Intercontinental Cup.", "Clubs listed twice, once for the league and once for the cup, were merged and their tier recalculated.", "Counts were updated on October 31, 2026 from Wikipedia's lists of winners. Only trophies already recorded in those lists are counted."],
-        src_title="Sources", about_title="About", about_page="About the project", about_desc="What The World's Biggest Clubs is, how clubs are ranked, and other recommended sports projects.", about_lead="A ranking of football clubs by what they have actually won, country by country and worldwide.", about_body=["The World's Biggest Clubs covers clubs from 16 countries and ranks them in five tiers, purely by the titles they have won: world titles, continental competitions, national leagues and cups.", "The site also lists the biggest men's national teams by World Cup titles. The debate never ends, which is exactly why the criteria and sources are open for anyone to check."], about_how="How it works", rec_h="Recommended projects", rec_p="Enjoyed this? Check out:", src_page="Title sources", intro_many="{n} clubs from {c} are in this ranking.", intro_one="1 club from {c} is in this ranking.", intro_top="Highest placed: {x} (#{r} in the world), with {s} counted titles.", og_alt="The World's Biggest Clubs: clubs ranked by titles", home_l="Home", src_lead="Title counts come from the project's own survey, updated on October 31, 2026 from Wikipedia's lists of winners. These are the references by country and competition.", src_world="World", src_cont="Continental",
-        foot_upd="Last updated:", foot_date="October 31, 2026", foot_by="Project created by", foot_special="The World's Biggest Clubs is a special project of", foot_note="This survey is under continuous review. Spotted a missing trophy? Arguing about it is part of football.",
+        crit_notes=["Each continent uses its own competitions. For Saudi clubs, the top continental count adds the AFC Champions League and the Arab Club Champions Cup, at the same level as a Libertadores or a UEFA Champions League, so the ranking measures dominance in each region without comparing the strength of the competitions.", "\"World\" covers the club world titles recognised in the project's references: the former Intercontinental Cup (1960–2004), the FIFA Club World Cup (including the expanded 32-club edition held since 2025) and the FIFA Intercontinental Cup, played every year since 2024.", "Clubs listed twice, once for the league and once for the cup, were merged and their tier recalculated.", "Counts were updated on December 21, 2026 from Wikipedia's lists of winners. Only trophies already recorded in those lists are counted."],
+        src_title="Sources", about_title="About", about_page="About the project", about_desc="What The World's Biggest Clubs is, how clubs are ranked, and other recommended sports projects.", about_lead="A ranking of football clubs by what they have actually won, country by country and worldwide.", about_body=["The World's Biggest Clubs covers clubs from 16 countries and ranks them in five tiers, purely by the titles they have won: world titles, continental competitions, national leagues and cups.", "The site also lists the biggest men's national teams by World Cup titles. The debate never ends, which is exactly why the criteria and sources are open for anyone to check."], about_how="How it works", rec_h="Recommended projects", src_page="Title sources", intro_many="{n} clubs from {c} are in this ranking.", intro_one="1 club from {c} is in this ranking.", intro_top="Highest placed: {x} (#{r} in the world), with {s} counted titles.", og_alt="The World's Biggest Clubs: clubs ranked by titles", home_l="Home", src_lead="Title counts come from the project's own survey, updated on December 21, 2026 from Wikipedia's lists of winners. These are the references by country and competition.", src_world="World", src_cont="Continental",
+        foot_upd="Last updated:", foot_date="December 21, 2026", foot_by="Project created by", foot_special="The World's Biggest Clubs is a special project of", foot_note="This survey is under continuous review. Spotted a missing trophy? Arguing about it is part of football.", foot_contact="Tell us",
         nf_title="Page not found", nf_p="This page has left the pitch.", nf_cta="Back to home",
         crit_desc="How clubs are ranked as GOAT, Legend, Star, Supporting or Traditional, and how ties are broken.", src_desc="The references used to count each club's titles, by country and competition.",
         ct_desc="The biggest clubs in {c} by titles: {n} ranked clubs, with world titles, continental trophies, leagues and cups.", ct_h1="The biggest clubs in {c}",
     ),
 }
-PATHS = {"pt": dict(home="", about="sobre.html", crit="criterios.html", src="fontes.html", ct="paises/{s}.html"), "en": dict(home="en/", about="en/about.html", crit="en/criteria.html", src="en/sources.html", ct="en/countries/{s}.html")}
+PATHS = {"pt": dict(home="", about="sobre.html", crit="criterios.html", src="fontes.html", nf="404.html", ct="paises/{s}.html"), "en": dict(home="en/", about="en/about.html", crit="en/criteria.html", src="en/sources.html", nf="404.html", ct="en/countries/{s}.html")}
 SLUG = {"pt": "sp", "en": "se"}
 OGIMG = {"pt": "og-image.png", "en": "og-image-en.png"}
 
@@ -107,18 +111,6 @@ WORLD_CUP = [
 ]
 WC_OTHERS = {"pt": "Holanda (3 vices), Hungria (2), Tchecoslováquia (2), Croácia (1) e Suécia (1).", "en": "Netherlands (3 runner-up finishes), Czechoslovakia (2), Hungary (2), Croatia (1) and Sweden (1)."}
 WC_REF = "en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
-
-
-RECOMMENDED = [
-    dict(icon="⚽", name=dict(pt="Lendas do Futebol Brasileiro", en="Legends of Brazilian Football"), url=dict(pt="https://lendasdofutebolbrasileiro.biblioverse.org", en="https://lendasdofutebolbrasileiro.biblioverse.org"),
-         pt="As seleções de todos os tempos da Seleção Brasileira e dos clubes do Brasil.", en="All-time squads of the Brazil national team and Brazilian clubs (in Portuguese)."),
-    dict(icon="🐐", name=dict(pt="GOATs", en="GOATs"), url=dict(pt="https://goat.biblioverse.org", en="https://goat.biblioverse.org/en/"),
-         pt="Os maiores atletas de todos os tempos em cada esporte.", en="The greatest athletes of all time in every sport."),
-]
-
-
-def rec_links(lang):
-    return "".join(f'<a href="{r["url"][lang]}" target="_blank" rel="noopener"><span aria-hidden="true">{r["icon"]}</span> {r["name"][lang]}</a>' for r in RECOMMENDED)
 
 
 def ordered(lang):
@@ -171,7 +163,7 @@ def page(lang, key, s_key, title, desc, body, nodes=(), cur=""):
     t = T[lang]
     s = s_key[SLUG[lang]] if s_key else None
     rel = PATHS[lang][key].format(s=s)
-    base = "../" * rel.count("/")
+    base = "/" if key == "nf" else "../" * rel.count("/")   # a 404 aparece em qualquer endereço
     alt = "en" if lang == "pt" else "pt"
     alt_rel = PATHS[alt][key].format(s=s_key[SLUG[alt]] if s_key else None)
     pt_rel, en_rel = (rel, alt_rel) if lang == "pt" else (alt_rel, rel)
@@ -180,6 +172,8 @@ def page(lang, key, s_key, title, desc, body, nodes=(), cur=""):
         return "".join(f'<a href="{h}"{" aria-current=\"page\"" if cur and cur == c else ""}>{l}</a>' for h, l, c in items)
     home = link(lang, "home", base) or "./"
     pt_a, en_a = base + (pt_rel or "./") if pt_rel or base else "./", base + en_rel
+    if key == "nf":
+        pt_a, en_a = "/", "/en/"
     url = SITE + rel
     graph = [
         {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": T["pt"]["site"], "alternateName": T["en"]["site"], "inLanguage": ["pt-BR", "en"], "author": {"@id": SITE + "#author"}, "publisher": {"@id": SITE + "#author"}},
@@ -234,11 +228,12 @@ def page(lang, key, s_key, title, desc, body, nodes=(), cur=""):
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
-<script src="https://biblioverse.org/superbar.js" defer></script>
+<script src="https://biblioverse.org/superbar_specials.js" defer></script>
 <link rel="stylesheet" href="{base}assets/styles.css?v={VER}">
+<link rel="stylesheet" href="{base}assets/comum.css?v={VER}">
 </head>
 <body>
-<nav id="bvbar" class="bvbar" data-current="biggestclubs" data-offset="none" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
+<nav id="bvbar" class="bvbar" data-current="biggestclubs" data-offset="none" data-bg="#0B7A43" data-fg="#ffffff" data-accent="#FFC94D" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:#0B7A43"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <a class="skip" href="#conteudo">{t["skip"]}</a>
 <header class="topbar wrap">
   <a class="logo" href="{home}" aria-label="{e(t["site"])}">{LOGO}<span>{t["short"]}</span></a>
@@ -255,16 +250,21 @@ def page(lang, key, s_key, title, desc, body, nodes=(), cur=""):
 </header>
 {body}
 <footer class="wrap footer">
-  <div class="foot-rec"><strong>{t["rec_p"]}</strong>{rec_links(lang)}</div>
+  <a class="logo foot-logo" href="{home}" aria-label="{e(t["site"])}">{LOGO}<span>{t["short"]}</span></a>
   <p><strong>{t["foot_upd"]}</strong> <time datetime="{UPDATED}">{t["foot_date"]}</time> · <a href="{link(lang, "crit", base)}">{t["nav_crit"]}</a> · <a href="{link(lang, "src", base)}">{t["nav_src"]}</a> · <a href="{link(lang, "about", base)}">{t["about_title"]}</a></p>
-  <p class="muted">{t["foot_note"]}</p>
+  <p class="muted">{t["foot_note"]} <a href="{LINKEDIN}" target="_blank" rel="noopener">{t["foot_contact"]}</a>.</p>
+  {COMUM[lang]["foot"]}
   <p class="credit">{t["foot_by"]} <a href="https://linkedin.com/in/juliocesarprava" target="_blank" rel="noopener author">Julio Cesar Prava</a>. {t["foot_special"]} <a href="https://biblioverse.org" target="_blank" rel="noopener">BiblioVerse</a>.</p>
 </footer>
 <script src="{base}assets/app.js?v={VER}"></script>
+<script src="{base}assets/comum.js?v={VER}"></script>
 {CF_SNIPPET}
 </body>
 </html>
 '''
+    if key == "nf":
+        html = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>\n|<meta property="og:url"[^>]*>\n|<script type="application/ld\+json">.*?</script>\n', "", html)
+        html = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex">', html)
     out = ROOT / (rel or "index.html")
     if rel.endswith("/"):
         out = ROOT / rel / "index.html"
@@ -471,11 +471,10 @@ def about(lang):
     t = T[lang]
     base = "../" if lang == "en" else ""
     paras = "".join(f"<p>{p}</p>" for p in t["about_body"])
-    cards = "".join(f'<a class="rec-card" href="{r["url"][lang]}" target="_blank" rel="noopener"><span class="rec-ico" aria-hidden="true">{r["icon"]}</span><span><strong>{r["name"][lang]}</strong><small>{r[lang]}</small></span></a>' for r in RECOMMENDED)
     body = f'''<main class="wrap page" id="conteudo">
   <header class="page-head"><p class="eyebrow">{e(t["site"])}</p><h1>{t["about_page"]}</h1><p class="lead">{t["about_lead"]}</p></header>
   <div class="prose">{paras}<h2>{t["about_how"]}</h2><p><a href="{link(lang, "crit", base)}">{t["crit_page"]}</a> · <a href="{link(lang, "src", base)}">{t["src_page"]}</a></p></div>
-  <section><h2 class="h">{t["rec_h"]}</h2><div class="rec-grid">{cards}</div></section>
+  <section><h2 class="h">{t["rec_h"]}</h2>{COMUM[lang]["grid"]}</section>
 </main>'''
     page(lang, "about", None, f'{t["about_page"]} · {t["short"]}', t["about_desc"], body, cur="about")
 
@@ -506,11 +505,20 @@ def extras():
     t, en = T["pt"], T["en"]
     manifest = dict(name=t["site"], short_name="Maiores Clubes", description=t["desc"], lang="pt-BR", start_url="/", display="standalone", background_color="#F3F2F8", theme_color="#0B7A43", icons=[dict(src="/icon-192.png", sizes="192x192", type="image/png"), dict(src="/icon-512.png", sizes="512x512", type="image/png")])
     (ROOT / "site.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-    (ROOT / "404.html").write_text(f'''<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{t["nf_title"]} · {t["short"]}</title><meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/styles.css?v={VER}"></head>
-<body><main class="wrap nf"><h1>404</h1><p class="lead">{t["nf_p"]}<br>{en["nf_p"]}</p><p><a class="go" href="/">{t["nf_cta"]}</a> <a class="go" href="/en/">{en["nf_cta"]}</a></p></main>{CF_SNIPPET}</body></html>
-''', encoding="utf-8", newline="\n")
+    body = f'''<main class="wrap nf" id="conteudo"><h1>404</h1><p class="lead">{t["nf_p"]}<br><span lang="en">{en["nf_p"]}</span></p><p><a class="go" href="/">{t["nf_cta"]}</a> <a class="go" href="/en/" lang="en">{en["nf_cta"]}</a></p></main>'''
+    page("pt", "nf", None, f'{t["nf_title"]} · {t["short"]}', t["nf_p"], body)
+
+
+def llms():
+    """Resumo do site em texto, para assistentes de IA."""
+    pt, en = T["pt"], T["en"]
+    li = lambda c: f'- {c["rank"]}. {c["name"]} ({c["ct"]["pt"]}): {c["total"]} títulos, {pt["tiers"][c["tier"]]}'
+    txt = [f'# {pt["site"]}', "", f'> {pt["desc"]}', "", f"Atualizado em {UPDATED}. Em português ({SITE}) e em inglês ({SITE}en/).", "",
+           "## Páginas", "", f'- [Critérios]({SITE}{PATHS["pt"]["crit"]})', f'- [Fontes]({SITE}{PATHS["pt"]["src"]})', f'- [Sobre]({SITE}{PATHS["pt"]["about"]})', "",
+           "## Países", ""]
+    txt += [f'- [{ct["pt"]}]({SITE}{PATHS["pt"]["ct"].format(s=ct["sp"])}): {len(ct["clubs"])} clubes' for ct in ordered("pt")]
+    txt += ["", "## Ranking mundial completo", ""] + [li(c) for c in CLUBS]
+    (ROOT / "llms.txt").write_text("\n".join(txt) + "\n", encoding="utf-8", newline="\n")
 
 
 for lang in T:
@@ -522,4 +530,5 @@ for lang in T:
     for i, ct in enumerate(order):
         country(lang, i, ct, order)
 extras()
+llms()
 print("built", len(CLUBS), "clubs,", 2 * (len(COUNTRIES) + 3), "pages")
