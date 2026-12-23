@@ -37,8 +37,9 @@ COUNTRIES = [
 MERGE = {
     "ar": {"Arsenal": "Arsenal de Sarandí"},
     "nl": {"Sparta": "Sparta Rotterdam", "ADO": "ADO Den Haag", "HBS": "HBS Craeyenhout", "NAC": "NAC Breda", "HVV": "HVV Den Haag", "RAP": "RAP Amsterdam"},
-    "be": {"Beveren": "KSK Beveren", "Racing Bruxelles": "Racing de Bruxelles", "Daring Bruxelles": "Daring de Bruxelles"},
+    "be": {"Beveren": "KSK Beveren", "Racing Bruxelles": "Racing de Bruxelles", "Daring Bruxelles": "Daring de Bruxelles", "Liégeois": "RFC Liège"},
     "sa": {"Al-Ettifaq": "Al-Ittifaq"},
+    "fr": {"Roubaix": "RC Roubaix"},  # a planilha somava três clubes de Roubaix; separados em updates.py
 }
 
 # Facts corrected against the sheet: (country, club, field, value, why)
