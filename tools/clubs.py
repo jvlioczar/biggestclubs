@@ -48,7 +48,7 @@ CORRECTIONS = [
 ]
 
 # Wrong or missing references in the sheets.
-REF_FIX = {"ec": {4: "en.wikipedia.org/wiki/Ecuadorian_Serie_A"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "sa": {2: "en.wikipedia.org/wiki/AFC_Champions_League_Elite / pt.wikipedia.org/wiki/Liga_dos_Campe%C3%B5es_%C3%81rabes"}}
+REF_FIX = {"ec": {4: "en.wikipedia.org/wiki/Ecuadorian_Serie_A"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "sa": {2: "en.wikipedia.org/wiki/AFC_Champions_League_Elite / pt.wikipedia.org/wiki/Liga_dos_Campe%C3%B5es_%C3%81rabes", 4: "en.wikipedia.org/wiki/Saudi_Pro_League", 5: "en.wikipedia.org/wiki/King%27s_Cup_(Saudi_Arabia)"}}
 
 
 def num(s):

@@ -2,7 +2,7 @@
 
 > 394 clubes de 16 países classificados por títulos mundiais, continentais e nacionais: GOATs, Lendas, Estrelas, Coadjuvantes e Presentes.
 
-Atualizado em 2026-12-23. Em português (https://biggestclubs.biblioverse.org/) e em inglês (https://biggestclubs.biblioverse.org/en/).
+Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) e em inglês (https://biggestclubs.biblioverse.org/en/).
 
 ## Páginas
 
@@ -62,10 +62,10 @@ Atualizado em 2026-12-23. Em português (https://biggestclubs.biblioverse.org/) 
 - 29. Vélez Sarsfield (Argentina): 13 títulos, GOAT
 - 30. Manchester City (Inglaterra): 20 títulos, GOAT
 - 31. Borussia Dortmund (Alemanha): 15 títulos, GOAT
-- 32. Al-Hilal (Arábia Saudita): 41 títulos, GOAT
+- 32. Al-Hilal (Arábia Saudita): 39 títulos, GOAT
 - 33. Palmeiras (Brasil): 21 títulos, GOAT
-- 34. Al-Ahli (Arábia Saudita): 28 títulos, GOAT
-- 35. Al-Ittihad (Arábia Saudita): 28 títulos, GOAT
+- 34. Al-Ahli (Arábia Saudita): 23 títulos, GOAT
+- 35. Al-Ittihad (Arábia Saudita): 24 títulos, GOAT
 - 36. Al-Ittifaq (Arábia Saudita): 9 títulos, GOAT
 - 37. Al-Shabab (Arábia Saudita): 13 títulos, GOAT
 - 38. Benfica (Portugal): 66 títulos, GOAT
@@ -74,7 +74,7 @@ Atualizado em 2026-12-23. Em português (https://biggestclubs.biblioverse.org/) 
 - 41. Nottingham Forest (Inglaterra): 5 títulos, GOAT
 - 42. Atlético de Madrid (Espanha): 25 títulos, Lenda
 - 43. LDU (Equador): 17 títulos, Lenda
-- 44. Al-Nassr (Arábia Saudita): 20 títulos, Lenda
+- 44. Al-Nassr (Arábia Saudita): 19 títulos, Lenda
 - 45. PSV Eindhoven (Holanda): 40 títulos, Lenda
 - 46. San Lorenzo (Argentina): 17 títulos, Lenda
 - 47. Aston Villa (Inglaterra): 16 títulos, Lenda
@@ -223,13 +223,13 @@ Atualizado em 2026-12-23. Em português (https://biggestclubs.biblioverse.org/) 
 - 190. Real Betis (Espanha): 4 títulos, Estrela
 - 191. Strasbourg (França): 4 títulos, Estrela
 - 192. 1860 Munich (Alemanha): 3 títulos, Estrela
-- 193. Al-Wehda (Arábia Saudita): 3 títulos, Estrela
-- 194. Deportivo La Coruña (Espanha): 3 títulos, Estrela
-- 195. Fortuna Düsseldorf (Alemanha): 3 títulos, Estrela
-- 196. Haarlem (Holanda): 3 títulos, Estrela
-- 197. Karlsruher SC (Alemanha): 3 títulos, Estrela
-- 198. Liverpool (Uruguai): 3 títulos, Estrela
-- 199. Montpellier (França): 3 títulos, Estrela
+- 193. Deportivo La Coruña (Espanha): 3 títulos, Estrela
+- 194. Fortuna Düsseldorf (Alemanha): 3 títulos, Estrela
+- 195. Haarlem (Holanda): 3 títulos, Estrela
+- 196. Karlsruher SC (Alemanha): 3 títulos, Estrela
+- 197. Liverpool (Uruguai): 3 títulos, Estrela
+- 198. Montpellier (França): 3 títulos, Estrela
+- 199. Al-Wehda (Arábia Saudita): 2 títulos, Estrela
 - 200. CA Paris (França): 2 títulos, Estrela
 - 201. Club Français (França): 2 títulos, Estrela
 - 202. FC Eindhoven (Holanda): 2 títulos, Estrela
