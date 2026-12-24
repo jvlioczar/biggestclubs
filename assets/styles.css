@@ -147,7 +147,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- seleções ---------- */
 #selecoes .eyebrow { margin-bottom: 6px; }
-.nt-grid { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+.nt-grid { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 12px; }
 .nt { display: flex; align-items: center; gap: 10px; background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px 18px; }
 .nt-pos { font: 800 16px var(--head); color: var(--muted); width: 18px; flex: none; }
 .nt-main { flex: 1; min-width: 0; }
@@ -233,7 +233,7 @@ a.sub:hover { color: var(--primary); }
 .prose h2 { font-size: 28px; font-weight: 900; margin: 32px 0 10px; }
 .prose p, .prose li { color: var(--ink-2); }
 .prose li { margin: 8px 0; }
-.src-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; margin-top: 24px; }
+.src-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 12px; margin-top: 24px; }
 .src-card { background: var(--card); border-radius: var(--r); padding: 18px; box-shadow: var(--shadow); min-width: 0; }
 .src-card h2 { font-size: 21px; font-weight: 800; }
 .src-card h2 a { color: var(--ink); text-decoration: none; }
@@ -286,7 +286,7 @@ a.sub:hover { color: var(--primary); }
   .logo { font-size: 16px; white-space: normal; line-height: 1.05; min-width: 0; }
   .topbar { gap: 8px; }
   .lang a { padding: 6px 10px; }
-  .src-grid, .nt-grid { grid-template-columns: 1fr; }
+  .src-grid, .nt-grid { grid-template-columns: minmax(0, 1fr); }
   .tiers-list li { grid-template-columns: 1fr; gap: 8px; }
   .select { flex: 1 1 40%; }
   .select select { width: 100%; max-width: none; }

@@ -15,7 +15,7 @@ CONMEBOL = {"cpt": "Libertadores", "cen": "Libertadores", "lpt": "Sul-Americana"
 # (France "Copa da Itália", Belgium "Taça dos Países Baixos", Ecuador/Paraguay "Copa Colômbia").
 COUNTRIES = [
     dict(id="br", pt="Brasil", en="Brazil", sp="brasil", se="brazil", flag="br", gid="1078701084", **CONMEBOL, n_pt="Brasileiro", n_en="Brasileirão", k_pt="Copa do Brasil", k_en="Copa do Brasil"),
-    dict(id="ar", pt="Argentina", en="Argentina", sp="argentina", se="argentina", flag="ar", gid="468792258", **CONMEBOL, n_pt="1ª Divisão", n_en="Primera División", k_pt="Copa Argentina", k_en="Copa Argentina"),
+    dict(id="ar", pt="Argentina", en="Argentina", sp="argentina", se="argentina", flag="ar", gid="468792258", **CONMEBOL, n_pt="1ª Divisão", n_en="Primera División", k_pt="Copa Argentina / Copa da Liga", k_en="Copa Argentina / Copa de la Liga"),
     dict(id="es", pt="Espanha", en="Spain", sp="espanha", se="spain", flag="es", gid="435463999", **UEFA, n_pt="La Liga", n_en="La Liga", k_pt="Copa do Rei", k_en="Copa del Rey"),
     dict(id="it", pt="Itália", en="Italy", sp="italia", se="italy", flag="it", gid="56227883", **UEFA, n_pt="Serie A", n_en="Serie A", k_pt="Copa da Itália", k_en="Coppa Italia"),
     dict(id="en", pt="Inglaterra", en="England", sp="inglaterra", se="england", flag="gb-eng", gid="1264450179", **UEFA, n_pt="1ª Divisão", n_en="Top flight", k_pt="Copa da Inglaterra", k_en="FA Cup"),
@@ -30,6 +30,10 @@ COUNTRIES = [
     dict(id="sa", pt="Arábia Saudita", en="Saudi Arabia", sp="arabia-saudita", se="saudi-arabia", flag="sa", gid="1397508171", cpt="Liga dos Campeões AFC e Árabe", cen="AFC and Arab Champions League", lpt="Copa do Golfo", len="Gulf Club Champions Cup", n_pt="1ª Divisão", n_en="Saudi League", k_pt="Copa do Rei", k_en="King's Cup"),
     dict(id="be", pt="Bélgica", en="Belgium", sp="belgica", se="belgium", flag="be", gid="1646722981", **UEFA, n_pt="1ª Divisão", n_en="Top flight", k_pt="Copa da Bélgica", k_en="Belgian Cup"),
     dict(id="rs", pt="Sérvia", en="Serbia", sp="servia", se="serbia", flag="rs", gid="1023056021", **UEFA, n_pt="1ª Divisão", n_en="Top flight", k_pt="Copa da Sérvia", k_en="Serbian Cup"),
+    # Países sem aba na planilha: os clubes vêm todos de updates.py, e as referências ficam aqui.
+    dict(id="mx", pt="México", en="Mexico", sp="mexico", se="mexico", flag="mx", cpt="Copa dos Campeões da Concacaf", cen="CONCACAF Champions Cup", lpt="Sul-Americana", len="Sudamericana", n_pt="1ª Divisão", n_en="Liga MX", k_pt="Copa MX", k_en="Copa MX", refs=["", "en.wikipedia.org/wiki/CONCACAF_Champions_Cup", "en.wikipedia.org/wiki/Copa_Sudamericana", "en.wikipedia.org/wiki/Liga_MX", "en.wikipedia.org/wiki/Copa_MX"]),
+    dict(id="eg", pt="Egito", en="Egypt", sp="egito", se="egypt", flag="eg", cpt="Liga dos Campeões da CAF", cen="CAF Champions League", lpt="Copa das Confederações da CAF", len="CAF Confederation Cup", n_pt="1ª Divisão", n_en="Egyptian Premier League", k_pt="Copa do Egito", k_en="Egypt Cup", refs=["", "en.wikipedia.org/wiki/CAF_Champions_League", "en.wikipedia.org/wiki/CAF_Confederation_Cup", "en.wikipedia.org/wiki/Egyptian_Premier_League", "en.wikipedia.org/wiki/Egypt_Cup"]),
+    dict(id="kr", pt="Coreia do Sul", en="South Korea", sp="coreia-do-sul", se="south-korea", flag="kr", cpt="Liga dos Campeões da AFC", cen="AFC Champions League", lpt="Liga dos Campeões da AFC 2 / Copa da AFC", len="AFC Champions League Two / AFC Cup", n_pt="1ª Divisão", n_en="K League 1", k_pt="Copa da Coreia", k_en="Korea Cup", refs=["", "en.wikipedia.org/wiki/AFC_Champions_League_Elite", "en.wikipedia.org/wiki/AFC_Champions_League_Two", "en.wikipedia.org/wiki/K_League_1", "en.wikipedia.org/wiki/Korean_FA_Cup"]),
 ]
 
 # The sheets merged league and cup winner lists, so one club can appear on two rows.
@@ -48,7 +52,7 @@ CORRECTIONS = [
 ]
 
 # Wrong or missing references in the sheets.
-REF_FIX = {"ec": {4: "en.wikipedia.org/wiki/Ecuadorian_Serie_A"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "sa": {2: "en.wikipedia.org/wiki/AFC_Champions_League_Elite / pt.wikipedia.org/wiki/Liga_dos_Campe%C3%B5es_%C3%81rabes", 4: "en.wikipedia.org/wiki/Saudi_Pro_League", 5: "en.wikipedia.org/wiki/King%27s_Cup_(Saudi_Arabia)"}}
+REF_FIX = {"ar": {5: "en.wikipedia.org/wiki/Copa_Argentina / en.wikipedia.org/wiki/Copa_de_la_Liga_Profesional / en.wikipedia.org/wiki/Copa_de_la_Superliga"}, "ec": {4: "en.wikipedia.org/wiki/Ecuadorian_Serie_A"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "es": {4: "en.wikipedia.org/wiki/List_of_Spanish_football_champions", 5: "en.wikipedia.org/wiki/Copa_del_Rey"}, "py": {5: "en.wikipedia.org/wiki/Copa_Paraguay"}, "sa": {2: "en.wikipedia.org/wiki/AFC_Champions_League_Elite / pt.wikipedia.org/wiki/Liga_dos_Campe%C3%B5es_%C3%81rabes", 4: "en.wikipedia.org/wiki/Saudi_Pro_League", 5: "en.wikipedia.org/wiki/King%27s_Cup_(Saudi_Arabia)"}}
 
 
 def num(s):
@@ -75,9 +79,11 @@ def load():
     """Returns (countries, clubs, report). Clubs are in world ranking order, each with .rank."""
     clubs, report = [], []
     for ct in COUNTRIES:
-        with open(SHEETS / f"{ct['gid']}.csv", encoding="utf-8", newline="") as f:
-            rows = list(csv.reader(f))
-        ct["refs"] = []
+        rows = []
+        if "gid" in ct:
+            with open(SHEETS / f"{ct['gid']}.csv", encoding="utf-8", newline="") as f:
+                rows = list(csv.reader(f))
+        ct.setdefault("refs", [])
         by = {}
         for r in rows[3:]:
             if r and r[0].startswith("Refer"):

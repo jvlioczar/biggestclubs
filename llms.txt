@@ -1,6 +1,6 @@
 # Maiores Clubes do Mundo
 
-> 394 clubes de 16 países classificados por títulos mundiais, continentais e nacionais: GOATs, Lendas, Estrelas, Coadjuvantes e Presentes.
+> 451 clubes de 19 países classificados por títulos mundiais, continentais e nacionais: GOATs, Lendas, Estrelas, Coadjuvantes e Presentes.
 
 Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) e em inglês (https://biggestclubs.biblioverse.org/en/).
 
@@ -13,11 +13,14 @@ Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) 
 ## Países
 
 - [Brasil](https://biggestclubs.biblioverse.org/paises/brasil.html): 27 clubes
-- [Argentina](https://biggestclubs.biblioverse.org/paises/argentina.html): 34 clubes
+- [México](https://biggestclubs.biblioverse.org/paises/mexico.html): 29 clubes
+- [Argentina](https://biggestclubs.biblioverse.org/paises/argentina.html): 36 clubes
 - [Arábia Saudita](https://biggestclubs.biblioverse.org/paises/arabia-saudita.html): 11 clubes
+- [Coreia do Sul](https://biggestclubs.biblioverse.org/paises/coreia-do-sul.html): 12 clubes
 - [Inglaterra](https://biggestclubs.biblioverse.org/paises/inglaterra.html): 46 clubes
 - [Itália](https://biggestclubs.biblioverse.org/paises/italia.html): 21 clubes
 - [Alemanha](https://biggestclubs.biblioverse.org/paises/alemanha.html): 35 clubes
+- [Egito](https://biggestclubs.biblioverse.org/paises/egito.html): 14 clubes
 - [Espanha](https://biggestclubs.biblioverse.org/paises/espanha.html): 21 clubes
 - [Holanda](https://biggestclubs.biblioverse.org/paises/holanda.html): 51 clubes
 - [Portugal](https://biggestclubs.biblioverse.org/paises/portugal.html): 14 clubes
@@ -34,7 +37,7 @@ Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) 
 - 1. Real Madrid (Espanha): 82 títulos, GOAT
 - 2. Milan (Itália): 35 títulos, GOAT
 - 3. Bayern Munich (Alemanha): 67 títulos, GOAT
-- 4. Boca Juniors (Argentina): 53 títulos, GOAT
+- 4. Boca Juniors (Argentina): 55 títulos, GOAT
 - 5. Peñarol (Uruguai): 64 títulos, GOAT
 - 6. Barcelona (Espanha): 69 títulos, GOAT
 - 7. Inter de Milão (Itália): 40 títulos, GOAT
@@ -52,7 +55,7 @@ Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) 
 - 19. Liverpool (Inglaterra): 38 títulos, GOAT
 - 20. River Plate (Argentina): 48 títulos, GOAT
 - 21. Flamengo (Brasil): 19 títulos, GOAT
-- 22. Estudiantes (Argentina): 13 títulos, GOAT
+- 22. Estudiantes (Argentina): 14 títulos, GOAT
 - 23. Olimpia (Paraguai): 54 títulos, GOAT
 - 24. Grêmio (Brasil): 11 títulos, GOAT
 - 25. Internacional (Brasil): 8 títulos, GOAT
@@ -62,366 +65,423 @@ Atualizado em 2026-12-24. Em português (https://biggestclubs.biblioverse.org/) 
 - 29. Vélez Sarsfield (Argentina): 13 títulos, GOAT
 - 30. Manchester City (Inglaterra): 20 títulos, GOAT
 - 31. Borussia Dortmund (Alemanha): 15 títulos, GOAT
-- 32. Al-Hilal (Arábia Saudita): 39 títulos, GOAT
-- 33. Palmeiras (Brasil): 21 títulos, GOAT
-- 34. Al-Ahli (Arábia Saudita): 23 títulos, GOAT
-- 35. Al-Ittihad (Arábia Saudita): 24 títulos, GOAT
-- 36. Al-Ittifaq (Arábia Saudita): 9 títulos, GOAT
-- 37. Al-Shabab (Arábia Saudita): 13 títulos, GOAT
-- 38. Benfica (Portugal): 66 títulos, GOAT
-- 39. Atlético Nacional (Colômbia): 28 títulos, GOAT
-- 40. Cruzeiro (Brasil): 12 títulos, GOAT
-- 41. Nottingham Forest (Inglaterra): 5 títulos, GOAT
-- 42. Atlético de Madrid (Espanha): 25 títulos, Lenda
-- 43. LDU (Equador): 17 títulos, Lenda
-- 44. Al-Nassr (Arábia Saudita): 19 títulos, Lenda
-- 45. PSV Eindhoven (Holanda): 40 títulos, Lenda
-- 46. San Lorenzo (Argentina): 17 títulos, Lenda
-- 47. Aston Villa (Inglaterra): 16 títulos, Lenda
-- 48. Olympique de Marseille (França): 21 títulos, Lenda
-- 49. Hamburger SV (Alemanha): 10 títulos, Lenda
-- 50. Fluminense (Brasil): 6 títulos, Lenda
-- 51. Once Caldas (Colômbia): 6 títulos, Lenda
-- 52. Vasco da Gama (Brasil): 6 títulos, Lenda
-- 53. Atlético Mineiro (Brasil): 6 títulos, Lenda
-- 54. Argentinos Juniors (Argentina): 4 títulos, Lenda
-- 55. Botafogo (Brasil): 4 títulos, Lenda
-- 56. Sevilla (Espanha): 13 títulos, Estrela
-- 57. Tottenham Hotspur (Inglaterra): 13 títulos, Estrela
-- 58. Borussia Mönchengladbach (Alemanha): 10 títulos, Estrela
-- 59. Independiente del Valle (Equador): 7 títulos, Estrela
-- 60. Lanús (Argentina): 4 títulos, Estrela
-- 61. Eintracht Frankfurt (Alemanha): 8 títulos, Estrela
-- 62. Athletico Paranaense (Brasil): 4 títulos, Estrela
-- 63. Parma (Itália): 5 títulos, Estrela
-- 64. Anderlecht (Bélgica): 44 títulos, Estrela
-- 65. Santa Fe (Colômbia): 14 títulos, Estrela
-- 66. Schalke 04 (Alemanha): 13 títulos, Estrela
-- 67. Valencia (Espanha): 15 títulos, Estrela
-- 68. Napoli (Itália): 11 títulos, Estrela
-- 69. Bayer Leverkusen (Alemanha): 4 títulos, Estrela
-- 70. Arsenal de Sarandí (Argentina): 3 títulos, Estrela
-- 71. Ipswich Town (Inglaterra): 3 títulos, Estrela
-- 72. Atalanta (Itália): 2 títulos, Estrela
-- 73. Cerro Porteño (Paraguai): 35 títulos, Estrela
-- 74. Partizan (Sérvia): 43 títulos, Estrela
-- 75. Libertad (Paraguai): 29 títulos, Estrela
-- 76. Sporting (Portugal): 39 títulos, Estrela
-- 77. Club Brugge (Bélgica): 32 títulos, Estrela
-- 78. Millonarios (Colômbia): 19 títulos, Estrela
-- 79. Barcelona de Guayaquil (Equador): 16 títulos, Estrela
-- 80. América de Cali (Colômbia): 15 títulos, Estrela
-- 81. Arsenal (Inglaterra): 28 títulos, Estrela
-- 82. Emelec (Equador): 14 títulos, Estrela
-- 83. El Nacional (Equador): 15 títulos, Estrela
-- 84. Union SG (Bélgica): 16 títulos, Estrela
-- 85. Junior (Colômbia): 14 títulos, Estrela
-- 86. Guaraní (Paraguai): 12 títulos, Estrela
-- 87. Standard Liège (Bélgica): 18 títulos, Estrela
-- 88. Saint-Étienne (França): 16 títulos, Estrela
-- 89. Deportivo Cali (Colômbia): 11 títulos, Estrela
-- 90. HVV Den Haag (Holanda): 11 títulos, Estrela
-- 91. Alumni (Argentina): 10 títulos, Estrela
-- 92. Everton (Inglaterra): 14 títulos, Estrela
-- 93. 1. FC Nürnberg (Alemanha): 13 títulos, Estrela
-- 94. Genoa (Itália): 10 títulos, Estrela
-- 95. Nacional (Paraguai): 9 títulos, Estrela
-- 96. Athletic Bilbao (Espanha): 32 títulos, Estrela
-- 97. Monaco (França): 13 títulos, Estrela
-- 98. Nantes (França): 12 títulos, Estrela
-- 99. Lyon (França): 12 títulos, Estrela
-- 100. Torino (Itália): 12 títulos, Estrela
-- 101. Bologna (Itália): 10 títulos, Estrela
-- 102. K Beerschot VAC (Bélgica): 9 títulos, Estrela
-- 103. Pro Vercelli (Itália): 7 títulos, Estrela
-- 104. Lille (França): 12 títulos, Estrela
-- 105. Bordeaux (França): 10 títulos, Estrela
-- 106. Independiente Medellín (Colômbia): 9 títulos, Estrela
-- 107. Sparta Rotterdam (Holanda): 9 títulos, Estrela
-- 108. Reims (França): 8 títulos, Estrela
-- 109. Sunderland (Inglaterra): 8 títulos, Estrela
-- 110. Racing de Bruxelles (Bélgica): 7 títulos, Estrela
-- 111. Newell's Old Boys (Argentina): 6 títulos, Estrela
-- 112. OFK Beograd (Sérvia): 10 títulos, Estrela
-- 113. Antwerp (Bélgica): 9 títulos, Estrela
-- 114. VfB Stuttgart (Alemanha): 9 títulos, Estrela
-- 115. Daring de Bruxelles (Bélgica): 6 títulos, Estrela
-- 116. Huracán (Argentina): 6 títulos, Estrela
-- 117. RAP Amsterdam (Holanda): 6 títulos, Estrela
-- 118. RFC Liège (Bélgica): 6 títulos, Estrela
-- 119. Rosario Central (Argentina): 6 títulos, Estrela
-- 120. Deportivo Quito (Equador): 5 títulos, Estrela
-- 121. Lomas Athletic (Argentina): 5 títulos, Estrela
-- 122. RC Roubaix (França): 5 títulos, Estrela
-- 123. Standard Athletic Club (França): 5 títulos, Estrela
-- 124. Newcastle United (Inglaterra): 10 títulos, Estrela
-- 125. Werder Bremen (Alemanha): 10 títulos, Estrela
-- 126. Genk (Bélgica): 9 títulos, Estrela
-- 127. Defensor Sporting (Uruguai): 7 títulos, Estrela
-- 128. Nice (França): 7 títulos, Estrela
-- 129. Sheffield Wednesday (Inglaterra): 7 títulos, Estrela
-- 130. 1. FC Kaiserslautern (Alemanha): 6 títulos, Estrela
-- 131. Lierse (Bélgica): 6 títulos, Estrela
-- 132. Mechelen (Bélgica): 6 títulos, Estrela
-- 133. Go Ahead (Holanda): 5 títulos, Estrela
-- 134. Danubio (Uruguai): 4 títulos, Estrela
-- 135. River Plate FC (Uruguai): 4 títulos, Estrela
-- 136. Roma (Itália): 12 títulos, Estrela
-- 137. Blackburn Rovers (Inglaterra): 9 títulos, Estrela
-- 138. 1. FC Köln (Alemanha): 7 títulos, Estrela
-- 139. Wolverhampton Wanderers (Inglaterra): 7 títulos, Estrela
-- 140. HFC (Holanda): 6 títulos, Estrela
-- 141. Cercle Brugge (Bélgica): 5 títulos, Estrela
-- 142. HBS Craeyenhout (Holanda): 5 títulos, Estrela
-- 143. Willem II (Holanda): 5 títulos, Estrela
-- 144. 1. FC Lokomotive Leipzig (Alemanha): 4 títulos, Estrela
-- 145. Deportes Tolima (Colômbia): 4 títulos, Estrela
-- 146. Huddersfield Town (Inglaterra): 4 títulos, Estrela
-- 147. Le Havre (França): 4 títulos, Estrela
-- 148. Leeds United (Inglaterra): 4 títulos, Estrela
-- 149. Belgrano Athletic (Argentina): 3 títulos, Estrela
-- 150. Greuther Fürth (Alemanha): 3 títulos, Estrela
-- 151. Helvétique Marseille (França): 3 títulos, Estrela
-- 152. Montevideo Wanderers (Uruguai): 3 títulos, Estrela
-- 153. Lazio (Itália): 9 títulos, Estrela
-- 154. Fiorentina (Itália): 8 títulos, Estrela
-- 155. AZ (Holanda): 7 títulos, Estrela
-- 156. RC Paris (França): 7 títulos, Estrela
-- 157. Real Sociedad (Espanha): 5 títulos, Estrela
-- 158. ADO Den Haag (Holanda): 4 títulos, Estrela
-- 159. Dresdner SC (Alemanha): 4 títulos, Estrela
-- 160. KSK Beveren (Bélgica): 4 títulos, Estrela
-- 161. Portsmouth (Inglaterra): 4 títulos, Estrela
-- 162. Preston North End (Inglaterra): 4 títulos, Estrela
-- 163. RCH (Holanda): 4 títulos, Estrela
-- 164. SK Jugoslavija (Sérvia): 4 títulos, Estrela
-- 165. Sochaux (França): 4 títulos, Estrela
-- 166. Sète (França): 4 títulos, Estrela
-- 167. Vojvodina (Sérvia): 4 títulos, Estrela
-- 168. Burnley (Inglaterra): 3 títulos, Estrela
-- 169. Derby County (Inglaterra): 3 títulos, Estrela
-- 170. Hannover 96 (Alemanha): 3 títulos, Estrela
-- 171. Sol de América (Paraguai): 3 títulos, Estrela
-- 172. Bahia (Brasil): 2 títulos, Estrela
-- 173. Estudiantil Porteño (Argentina): 2 títulos, Estrela
-- 174. FC Viktoria 1889 Berlin (Alemanha): 2 títulos, Estrela
-- 175. Ferro Carril Oeste (Argentina): 2 títulos, Estrela
-- 176. Heracles (Holanda): 2 títulos, Estrela
-- 177. Hertha BSC (Alemanha): 2 títulos, Estrela
-- 178. Porteño (Argentina): 2 títulos, Estrela
-- 179. Quilmes (Argentina): 2 títulos, Estrela
-- 180. Sportivo Luqueño (Paraguai): 2 títulos, Estrela
-- 181. Boavista (Portugal): 6 títulos, Estrela
-- 182. West Bromwich Albion (Inglaterra): 6 títulos, Estrela
-- 183. Auxerre (França): 5 títulos, Estrela
-- 184. Gent (Bélgica): 5 títulos, Estrela
-- 185. Quick Den Haag (Holanda): 5 títulos, Estrela
-- 186. Sampdoria (Itália): 5 títulos, Estrela
-- 187. Sheffield United (Inglaterra): 5 títulos, Estrela
-- 188. Belenenses (Portugal): 4 títulos, Estrela
-- 189. FC Twente (Holanda): 4 títulos, Estrela
-- 190. Real Betis (Espanha): 4 títulos, Estrela
-- 191. Strasbourg (França): 4 títulos, Estrela
-- 192. 1860 Munich (Alemanha): 3 títulos, Estrela
-- 193. Deportivo La Coruña (Espanha): 3 títulos, Estrela
-- 194. Fortuna Düsseldorf (Alemanha): 3 títulos, Estrela
-- 195. Haarlem (Holanda): 3 títulos, Estrela
-- 196. Karlsruher SC (Alemanha): 3 títulos, Estrela
-- 197. Liverpool (Uruguai): 3 títulos, Estrela
-- 198. Montpellier (França): 3 títulos, Estrela
-- 199. Al-Wehda (Arábia Saudita): 2 títulos, Estrela
-- 200. CA Paris (França): 2 títulos, Estrela
-- 201. Club Français (França): 2 títulos, Estrela
-- 202. FC Eindhoven (Holanda): 2 títulos, Estrela
-- 203. Leicester City (Inglaterra): 2 títulos, Estrela
-- 204. Lens (França): 2 títulos, Estrela
-- 205. NAC Breda (Holanda): 2 títulos, Estrela
-- 206. Rapid Wien (Alemanha): 2 títulos, Estrela
-- 207. Rot-Weiss Essen (Alemanha): 2 títulos, Estrela
-- 208. Sport (Brasil): 2 títulos, Estrela
-- 209. VfL Wolfsburg (Alemanha): 2 títulos, Estrela
-- 210. Real Zaragoza (Espanha): 6 títulos, Estrela
-- 211. Red Star (França): 5 títulos, Estrela
-- 212. Wanderers F.C. (Inglaterra): 5 títulos, Estrela
-- 213. Bolton Wanderers (Inglaterra): 4 títulos, Estrela
-- 214. Espanyol (Espanha): 4 títulos, Estrela
-- 215. Real Unión (Espanha): 3 títulos, Estrela
-- 216. Rennes (França): 3 títulos, Estrela
-- 217. SC Braga (Portugal): 3 títulos, Estrela
-- 218. Utrecht (Holanda): 3 títulos, Estrela
-- 219. Vitória de Setúbal (Portugal): 3 títulos, Estrela
-- 220. West Ham United (Inglaterra): 3 títulos, Estrela
-- 221. Académica (Portugal): 2 títulos, Estrela
-- 222. Bury (Inglaterra): 2 títulos, Estrela
-- 223. CASG Paris (França): 2 títulos, Estrela
-- 224. DFC (Holanda): 2 títulos, Estrela
-- 225. Fortuna'54 (Holanda): 2 títulos, Estrela
-- 226. Guingamp (França): 2 títulos, Estrela
-- 227. KSC Lokeren (Bélgica): 2 títulos, Estrela
-- 228. Metz (França): 2 títulos, Estrela
-- 229. Old Etonians (Inglaterra): 2 títulos, Estrela
-- 230. RB Leipzig (Alemanha): 2 títulos, Estrela
-- 231. Roda JC (Holanda): 2 títulos, Estrela
-- 232. SV Thor Waterschei (Bélgica): 2 títulos, Estrela
-- 233. Sedan (França): 2 títulos, Estrela
-- 234. VOC Rotterdam (Holanda): 2 títulos, Estrela
-- 235. Wageningen (Holanda): 2 títulos, Estrela
-- 236. Zulte Waregem (Bélgica): 2 títulos, Estrela
-- 237. Chapecoense (Brasil): 1 títulos, Coadjuvante
-- 238. Defensa y Justicia (Argentina): 1 títulos, Coadjuvante
-- 239. Villarreal (Espanha): 1 títulos, Coadjuvante
-- 240. Al-Fateh (Arábia Saudita): 1 títulos, Coadjuvante
-- 241. Atlético Bucaramanga (Colômbia): 1 títulos, Coadjuvante
-- 242. Aucas (Equador): 1 títulos, Coadjuvante
-- 243. BVV (Holanda): 1 títulos, Coadjuvante
-- 244. Banfield (Argentina): 1 títulos, Coadjuvante
-- 245. Be Quick (Holanda): 1 títulos, Coadjuvante
-- 246. Belgrano (Argentina): 1 títulos, Coadjuvante
-- 247. Bella Vista (Uruguai): 1 títulos, Coadjuvante
-- 248. Boyacá Chicó (Colômbia): 1 títulos, Coadjuvante
-- 249. CO Roubaix-Tourcoing (França): 1 títulos, Coadjuvante
-- 250. Cagliari (Itália): 1 títulos, Coadjuvante
-- 251. Casale (Itália): 1 títulos, Coadjuvante
-- 252. Central Español (Uruguai): 1 títulos, Coadjuvante
-- 253. Chacarita Juniors (Argentina): 1 títulos, Coadjuvante
-- 254. Coritiba (Brasil): 1 títulos, Coadjuvante
-- 255. Cúcuta Deportivo (Colômbia): 1 títulos, Coadjuvante
-- 256. DOS (Holanda): 1 títulos, Coadjuvante
-- 257. DWS (Holanda): 1 títulos, Coadjuvante
-- 258. De Volewijckers (Holanda): 1 títulos, Coadjuvante
-- 259. Delfín (Equador): 1 títulos, Coadjuvante
-- 260. Deportes Quindío (Colômbia): 1 títulos, Coadjuvante
-- 261. Deportivo Cuenca (Equador): 1 títulos, Coadjuvante
-- 262. Deportivo Pasto (Colômbia): 1 títulos, Coadjuvante
-- 263. Deportivo Pereira (Colômbia): 1 títulos, Coadjuvante
-- 264. Dock Sud (Argentina): 1 títulos, Coadjuvante
-- 265. Eintracht Braunschweig (Alemanha): 1 títulos, Coadjuvante
-- 266. Everest (Equador): 1 títulos, Coadjuvante
-- 267. Freiburger FC (Alemanha): 1 títulos, Coadjuvante
-- 268. Gallia Club Paris (França): 1 títulos, Coadjuvante
-- 269. Gimnasia y Esgrima (Argentina): 1 títulos, Coadjuvante
-- 270. Guarani (Brasil): 1 títulos, Coadjuvante
-- 271. Hellas Verona (Itália): 1 títulos, Coadjuvante
-- 272. Holstein Kiel (Alemanha): 1 títulos, Coadjuvante
-- 273. Karlsruher FV (Alemanha): 1 títulos, Coadjuvante
-- 274. Limburgia (Holanda): 1 títulos, Coadjuvante
-- 275. Lomas Academy (Argentina): 1 títulos, Coadjuvante
-- 276. Novese (Itália): 1 títulos, Coadjuvante
-- 277. Obilić (Sérvia): 1 títulos, Coadjuvante
-- 278. Old Caledonians (Argentina): 1 títulos, Coadjuvante
-- 279. Olmedo (Equador): 1 títulos, Coadjuvante
-- 280. Platense (Argentina): 1 títulos, Coadjuvante
-- 281. Presidente Hayes (Paraguai): 1 títulos, Coadjuvante
-- 282. Progreso (Uruguai): 1 títulos, Coadjuvante
-- 283. RWD Molenbeek (Bélgica): 1 títulos, Coadjuvante
-- 284. Rampla Juniors (Uruguai): 1 títulos, Coadjuvante
-- 285. Rapid JC (Holanda): 1 títulos, Coadjuvante
-- 286. Rouen (França): 1 títulos, Coadjuvante
-- 287. SC Enschede (Holanda): 1 títulos, Coadjuvante
-- 288. SVV (Holanda): 1 títulos, Coadjuvante
-- 289. Saint-Raphaël (França): 1 títulos, Coadjuvante
-- 290. SpVg Blau-Weiß 90 Berlin (Alemanha): 1 títulos, Coadjuvante
-- 291. Sportivo Barracas (Argentina): 1 títulos, Coadjuvante
-- 292. St. Andrew's (Argentina): 1 títulos, Coadjuvante
-- 293. Stade Français (França): 1 títulos, Coadjuvante
-- 294. US Tourcoing (França): 1 títulos, Coadjuvante
-- 295. Unión Magdalena (Colômbia): 1 títulos, Coadjuvante
-- 296. VV Concordia (Holanda): 1 títulos, Coadjuvante
-- 297. VfR Mannheim (Alemanha): 1 títulos, Coadjuvante
-- 298. Al-Faisaly (Arábia Saudita): 1 títulos, Coadjuvante
-- 299. Al-Fayha (Arábia Saudita): 1 títulos, Coadjuvante
-- 300. Al-Taawoun (Arábia Saudita): 1 títulos, Coadjuvante
-- 301. Arenas Club (Espanha): 1 títulos, Coadjuvante
-- 302. Barnsley (Inglaterra): 1 títulos, Coadjuvante
-- 303. Bastia (França): 1 títulos, Coadjuvante
-- 304. Beira-Mar (Portugal): 1 títulos, Coadjuvante
-- 305. Blackburn Olympic (Inglaterra): 1 títulos, Coadjuvante
-- 306. Blackpool (Inglaterra): 1 títulos, Coadjuvante
-- 307. Boca Juniors de Cali (Colômbia): 1 títulos, Coadjuvante
-- 308. Bradford City (Inglaterra): 1 títulos, Coadjuvante
-- 309. CVV (Holanda): 1 títulos, Coadjuvante
-- 310. Cannes (França): 1 títulos, Coadjuvante
-- 311. Cardiff City (Inglaterra): 1 títulos, Coadjuvante
-- 312. Central Córdoba (Argentina): 1 títulos, Coadjuvante
-- 313. Charlton Athletic (Inglaterra): 1 títulos, Coadjuvante
-- 314. Clapham Rovers (Inglaterra): 1 títulos, Coadjuvante
-- 315. Club Ciclista (Espanha): 1 títulos, Coadjuvante
-- 316. Concordia (Holanda): 1 títulos, Coadjuvante
-- 317. Coventry City (Inglaterra): 1 títulos, Coadjuvante
-- 318. Criciúma (Brasil): 1 títulos, Coadjuvante
-- 319. Crystal Palace (Inglaterra): 1 títulos, Coadjuvante
-- 320. Desportivo das Aves (Portugal): 1 títulos, Coadjuvante
-- 321. Estrela da Amadora (Portugal): 1 títulos, Coadjuvante
-- 322. Excelsior Roubaix (França): 1 títulos, Coadjuvante
-- 323. FC Groningen (Holanda): 1 títulos, Coadjuvante
-- 324. First Vienna (Alemanha): 1 títulos, Coadjuvante
-- 325. General Caballero (Paraguai): 1 títulos, Coadjuvante
-- 326. Germinal Beerschot (Bélgica): 1 títulos, Coadjuvante
-- 327. Germinal Ekeren (Bélgica): 1 títulos, Coadjuvante
-- 328. Heerenveen (Holanda): 1 títulos, Coadjuvante
-- 329. Independiente Rivadavia (Argentina): 1 títulos, Coadjuvante
-- 330. Jagodina (Sérvia): 1 títulos, Coadjuvante
-- 331. Juventude (Brasil): 1 títulos, Coadjuvante
-- 332. KFC Uerdingen 05 (Alemanha): 1 títulos, Coadjuvante
-- 333. KSV Waregem (Bélgica): 1 títulos, Coadjuvante
-- 334. KVC Westerlo (Bélgica): 1 títulos, Coadjuvante
-- 335. Kickers Offenbach (Alemanha): 1 títulos, Coadjuvante
-- 336. LONGA (Holanda): 1 títulos, Coadjuvante
-- 337. La Equidad (Colômbia): 1 títulos, Coadjuvante
-- 338. La Louvière (Bélgica): 1 títulos, Coadjuvante
-- 339. Leixões (Portugal): 1 títulos, Coadjuvante
-- 340. Lorient (França): 1 títulos, Coadjuvante
-- 341. Mallorca (Espanha): 1 títulos, Coadjuvante
-- 342. Nancy (França): 1 títulos, Coadjuvante
-- 343. Nancy-Lorraine (França): 1 títulos, Coadjuvante
-- 344. Notts County (Inglaterra): 1 títulos, Coadjuvante
-- 345. Old Carthusians (Inglaterra): 1 títulos, Coadjuvante
-- 346. Olympique de Paris (França): 1 títulos, Coadjuvante
-- 347. Oxford University (Inglaterra): 1 títulos, Coadjuvante
-- 348. PEC Zwolle (Holanda): 1 títulos, Coadjuvante
-- 349. Patronato (Argentina): 1 títulos, Coadjuvante
-- 350. Paulista (Brasil): 1 títulos, Coadjuvante
-- 351. Quick 1888 (Holanda): 1 títulos, Coadjuvante
-- 352. Racing Tournai (Bélgica): 1 títulos, Coadjuvante
-- 353. Racing de Irún (Espanha): 1 títulos, Coadjuvante
-- 354. Roermond (Holanda): 1 títulos, Coadjuvante
-- 355. Royal Engineers (Inglaterra): 1 títulos, Coadjuvante
-- 356. SAND Subotica (Sérvia): 1 títulos, Coadjuvante
-- 357. Santo André (Brasil): 1 títulos, Coadjuvante
-- 358. Schoten (Holanda): 1 títulos, Coadjuvante
-- 359. Schwarz-Weiss Essen (Alemanha): 1 títulos, Coadjuvante
-- 360. Smederevo (Sérvia): 1 títulos, Coadjuvante
-- 361. Southampton (Inglaterra): 1 títulos, Coadjuvante
-- 362. Sportivo Ameliano (Paraguai): 1 títulos, Coadjuvante
-- 363. Torreense (Portugal): 1 títulos, Coadjuvante
-- 364. Toulouse (França): 1 títulos, Coadjuvante
-- 365. Toulouse (1937) (França): 1 títulos, Coadjuvante
-- 366. Universidad Católica (Equador): 1 títulos, Coadjuvante
-- 367. VSV (Holanda): 1 títulos, Coadjuvante
-- 368. VUC Den Haag (Holanda): 1 títulos, Coadjuvante
-- 369. VVV (Holanda): 1 títulos, Coadjuvante
-- 370. Vado (Itália): 1 títulos, Coadjuvante
-- 371. Velocitas Breda (Holanda): 1 títulos, Coadjuvante
-- 372. Velocitas Groningen (Holanda): 1 títulos, Coadjuvante
-- 373. Venezia (Itália): 1 títulos, Coadjuvante
-- 374. Vicenza (Itália): 1 títulos, Coadjuvante
-- 375. Vitesse (Holanda): 1 títulos, Coadjuvante
-- 376. Vitória de Guimarães (Portugal): 1 títulos, Coadjuvante
-- 377. Wigan Athletic (Inglaterra): 1 títulos, Coadjuvante
-- 378. Wimbledon (Inglaterra): 1 títulos, Coadjuvante
-- 379. ZFC (Holanda): 1 títulos, Coadjuvante
-- 380. Čukarički (Sérvia): 1 títulos, Coadjuvante
-- 381. Železnik (Sérvia): 1 títulos, Coadjuvante
-- 382. Atlético Huila (Colômbia): 0 títulos, Presente
-- 383. Bragantino (Brasil): 0 títulos, Presente
-- 384. Celta de Vigo (Espanha): 0 títulos, Presente
-- 385. Cortuluá (Colômbia): 0 títulos, Presente
-- 386. Envigado (Colômbia): 0 títulos, Presente
-- 387. Fortaleza (Brasil): 0 títulos, Presente
-- 388. Fulham (Inglaterra): 0 títulos, Presente
-- 389. Goiás (Brasil): 0 títulos, Presente
-- 390. Levante (Espanha): 0 títulos, Presente
-- 391. Náutico (Brasil): 0 títulos, Presente
-- 392. Osasuna (Espanha): 0 títulos, Presente
-- 393. Sporting de Gijón (Espanha): 0 títulos, Presente
-- 394. Vitória (Brasil): 0 títulos, Presente
+- 32. Al Ahly (Egito): 97 títulos, GOAT
+- 33. América (México): 29 títulos, GOAT
+- 34. Cruz Azul (México): 22 títulos, GOAT
+- 35. Al-Hilal (Arábia Saudita): 39 títulos, GOAT
+- 36. Pachuca (México): 14 títulos, GOAT
+- 37. Zamalek (Egito): 51 títulos, GOAT
+- 38. Monterrey (México): 13 títulos, GOAT
+- 39. Palmeiras (Brasil): 21 títulos, GOAT
+- 40. Al-Ahli (Arábia Saudita): 23 títulos, GOAT
+- 41. Al-Ittihad (Arábia Saudita): 24 títulos, GOAT
+- 42. Toluca (México): 17 títulos, GOAT
+- 43. Pumas UNAM (México): 11 títulos, GOAT
+- 44. Pohang Steelers (Coreia do Sul): 14 títulos, GOAT
+- 45. Al-Ittifaq (Arábia Saudita): 9 títulos, GOAT
+- 46. Al-Shabab (Arábia Saudita): 13 títulos, GOAT
+- 47. Benfica (Portugal): 66 títulos, GOAT
+- 48. Atlético Nacional (Colômbia): 28 títulos, GOAT
+- 49. Guadalajara (México): 18 títulos, GOAT
+- 50. Jeonbuk Hyundai Motors (Coreia do Sul): 18 títulos, GOAT
+- 51. Seongnam (Coreia do Sul): 12 títulos, GOAT
+- 52. Ulsan HD (Coreia do Sul): 8 títulos, GOAT
+- 53. Cruzeiro (Brasil): 12 títulos, GOAT
+- 54. Suwon Samsung Bluewings (Coreia do Sul): 11 títulos, GOAT
+- 55. Atlante (México): 7 títulos, GOAT
+- 56. Nottingham Forest (Inglaterra): 5 títulos, GOAT
+- 57. Atlético de Madrid (Espanha): 25 títulos, Lenda
+- 58. LDU (Equador): 17 títulos, Lenda
+- 59. Al-Nassr (Arábia Saudita): 19 títulos, Lenda
+- 60. PSV Eindhoven (Holanda): 40 títulos, Lenda
+- 61. San Lorenzo (Argentina): 17 títulos, Lenda
+- 62. Aston Villa (Inglaterra): 16 títulos, Lenda
+- 63. Olympique de Marseille (França): 21 títulos, Lenda
+- 64. León (México): 14 títulos, Lenda
+- 65. Tigres UANL (México): 12 títulos, Lenda
+- 66. Hamburger SV (Alemanha): 10 títulos, Lenda
+- 67. Busan IPark (Coreia do Sul): 6 títulos, Lenda
+- 68. Fluminense (Brasil): 6 títulos, Lenda
+- 69. Once Caldas (Colômbia): 6 títulos, Lenda
+- 70. Vasco da Gama (Brasil): 6 títulos, Lenda
+- 71. Necaxa (México): 8 títulos, Lenda
+- 72. Atlético Mineiro (Brasil): 6 títulos, Lenda
+- 73. Ismaily (Egito): 6 títulos, Lenda
+- 74. Argentinos Juniors (Argentina): 4 títulos, Lenda
+- 75. Botafogo (Brasil): 4 títulos, Lenda
+- 76. Puebla (México): 8 títulos, Lenda
+- 77. Pyramids (Egito): 3 títulos, Lenda
+- 78. Leones Negros UdeG (México): 2 títulos, Lenda
+- 79. Atlético Español (México): 1 títulos, Lenda
+- 80. Sevilla (Espanha): 13 títulos, Estrela
+- 81. Tottenham Hotspur (Inglaterra): 13 títulos, Estrela
+- 82. Borussia Mönchengladbach (Alemanha): 10 títulos, Estrela
+- 83. Independiente del Valle (Equador): 7 títulos, Estrela
+- 84. Lanús (Argentina): 4 títulos, Estrela
+- 85. Eintracht Frankfurt (Alemanha): 8 títulos, Estrela
+- 86. Athletico Paranaense (Brasil): 4 títulos, Estrela
+- 87. Parma (Itália): 5 títulos, Estrela
+- 88. Anderlecht (Bélgica): 44 títulos, Estrela
+- 89. Santa Fe (Colômbia): 14 títulos, Estrela
+- 90. Schalke 04 (Alemanha): 13 títulos, Estrela
+- 91. Valencia (Espanha): 15 títulos, Estrela
+- 92. Napoli (Itália): 11 títulos, Estrela
+- 93. Bayer Leverkusen (Alemanha): 4 títulos, Estrela
+- 94. Arsenal de Sarandí (Argentina): 3 títulos, Estrela
+- 95. Ipswich Town (Inglaterra): 3 títulos, Estrela
+- 96. Atalanta (Itália): 2 títulos, Estrela
+- 97. Cerro Porteño (Paraguai): 35 títulos, Estrela
+- 98. Partizan (Sérvia): 43 títulos, Estrela
+- 99. Libertad (Paraguai): 29 títulos, Estrela
+- 100. Sporting (Portugal): 39 títulos, Estrela
+- 101. Club Brugge (Bélgica): 32 títulos, Estrela
+- 102. Millonarios (Colômbia): 19 títulos, Estrela
+- 103. Barcelona de Guayaquil (Equador): 16 títulos, Estrela
+- 104. América de Cali (Colômbia): 15 títulos, Estrela
+- 105. Arsenal (Inglaterra): 28 títulos, Estrela
+- 106. Emelec (Equador): 14 títulos, Estrela
+- 107. El Nacional (Equador): 14 títulos, Estrela
+- 108. Union SG (Bélgica): 16 títulos, Estrela
+- 109. Junior (Colômbia): 14 títulos, Estrela
+- 110. Guaraní (Paraguai): 12 títulos, Estrela
+- 111. Standard Liège (Bélgica): 18 títulos, Estrela
+- 112. Saint-Étienne (França): 16 títulos, Estrela
+- 113. Deportivo Cali (Colômbia): 11 títulos, Estrela
+- 114. HVV Den Haag (Holanda): 11 títulos, Estrela
+- 115. Alumni (Argentina): 10 títulos, Estrela
+- 116. Everton (Inglaterra): 14 títulos, Estrela
+- 117. 1. FC Nürnberg (Alemanha): 13 títulos, Estrela
+- 118. Genoa (Itália): 10 títulos, Estrela
+- 119. Nacional (Paraguai): 9 títulos, Estrela
+- 120. Athletic Bilbao (Espanha): 32 títulos, Estrela
+- 121. Monaco (França): 13 títulos, Estrela
+- 122. Nantes (França): 12 títulos, Estrela
+- 123. Lyon (França): 12 títulos, Estrela
+- 124. Torino (Itália): 12 títulos, Estrela
+- 125. Bologna (Itália): 10 títulos, Estrela
+- 126. FC Seoul (Coreia do Sul): 9 títulos, Estrela
+- 127. K Beerschot VAC (Bélgica): 9 títulos, Estrela
+- 128. Pro Vercelli (Itália): 7 títulos, Estrela
+- 129. Lille (França): 12 títulos, Estrela
+- 130. Bordeaux (França): 10 títulos, Estrela
+- 131. Independiente Medellín (Colômbia): 9 títulos, Estrela
+- 132. Sparta Rotterdam (Holanda): 9 títulos, Estrela
+- 133. Reims (França): 8 títulos, Estrela
+- 134. Sunderland (Inglaterra): 8 títulos, Estrela
+- 135. Racing de Bruxelles (Bélgica): 7 títulos, Estrela
+- 136. Santos Laguna (México): 7 títulos, Estrela
+- 137. Newell's Old Boys (Argentina): 6 títulos, Estrela
+- 138. OFK Beograd (Sérvia): 10 títulos, Estrela
+- 139. Antwerp (Bélgica): 9 títulos, Estrela
+- 140. VfB Stuttgart (Alemanha): 9 títulos, Estrela
+- 141. Rosario Central (Argentina): 7 títulos, Estrela
+- 142. Daring de Bruxelles (Bélgica): 6 títulos, Estrela
+- 143. Huracán (Argentina): 6 títulos, Estrela
+- 144. RAP Amsterdam (Holanda): 6 títulos, Estrela
+- 145. RFC Liège (Bélgica): 6 títulos, Estrela
+- 146. Deportivo Quito (Equador): 5 títulos, Estrela
+- 147. Lomas Athletic (Argentina): 5 títulos, Estrela
+- 148. RC Roubaix (França): 5 títulos, Estrela
+- 149. Standard Athletic Club (França): 5 títulos, Estrela
+- 150. Newcastle United (Inglaterra): 10 títulos, Estrela
+- 151. Werder Bremen (Alemanha): 10 títulos, Estrela
+- 152. Genk (Bélgica): 9 títulos, Estrela
+- 153. Defensor Sporting (Uruguai): 7 títulos, Estrela
+- 154. Nice (França): 7 títulos, Estrela
+- 155. Sheffield Wednesday (Inglaterra): 7 títulos, Estrela
+- 156. 1. FC Kaiserslautern (Alemanha): 6 títulos, Estrela
+- 157. Lierse (Bélgica): 6 títulos, Estrela
+- 158. Mechelen (Bélgica): 6 títulos, Estrela
+- 159. Go Ahead (Holanda): 5 títulos, Estrela
+- 160. Danubio (Uruguai): 4 títulos, Estrela
+- 161. River Plate FC (Uruguai): 4 títulos, Estrela
+- 162. Roma (Itália): 12 títulos, Estrela
+- 163. Blackburn Rovers (Inglaterra): 9 títulos, Estrela
+- 164. 1. FC Köln (Alemanha): 7 títulos, Estrela
+- 165. Atlas (México): 7 títulos, Estrela
+- 166. Wolverhampton Wanderers (Inglaterra): 7 títulos, Estrela
+- 167. HFC (Holanda): 6 títulos, Estrela
+- 168. Cercle Brugge (Bélgica): 5 títulos, Estrela
+- 169. HBS Craeyenhout (Holanda): 5 títulos, Estrela
+- 170. Willem II (Holanda): 5 títulos, Estrela
+- 171. 1. FC Lokomotive Leipzig (Alemanha): 4 títulos, Estrela
+- 172. Deportes Tolima (Colômbia): 4 títulos, Estrela
+- 173. Huddersfield Town (Inglaterra): 4 títulos, Estrela
+- 174. Le Havre (França): 4 títulos, Estrela
+- 175. Leeds United (Inglaterra): 4 títulos, Estrela
+- 176. Belgrano Athletic (Argentina): 3 títulos, Estrela
+- 177. Greuther Fürth (Alemanha): 3 títulos, Estrela
+- 178. Helvétique Marseille (França): 3 títulos, Estrela
+- 179. Montevideo Wanderers (Uruguai): 3 títulos, Estrela
+- 180. Lazio (Itália): 9 títulos, Estrela
+- 181. Fiorentina (Itália): 8 títulos, Estrela
+- 182. AZ (Holanda): 7 títulos, Estrela
+- 183. RC Paris (França): 7 títulos, Estrela
+- 184. Real Sociedad (Espanha): 5 títulos, Estrela
+- 185. ADO Den Haag (Holanda): 4 títulos, Estrela
+- 186. Dresdner SC (Alemanha): 4 títulos, Estrela
+- 187. KSK Beveren (Bélgica): 4 títulos, Estrela
+- 188. Portsmouth (Inglaterra): 4 títulos, Estrela
+- 189. Preston North End (Inglaterra): 4 títulos, Estrela
+- 190. RCH (Holanda): 4 títulos, Estrela
+- 191. SK Jugoslavija (Sérvia): 4 títulos, Estrela
+- 192. Sochaux (França): 4 títulos, Estrela
+- 193. Sète (França): 4 títulos, Estrela
+- 194. Veracruz (México): 4 títulos, Estrela
+- 195. Vojvodina (Sérvia): 4 títulos, Estrela
+- 196. Zacatepec (México): 4 títulos, Estrela
+- 197. Burnley (Inglaterra): 3 títulos, Estrela
+- 198. Derby County (Inglaterra): 3 títulos, Estrela
+- 199. Hannover 96 (Alemanha): 3 títulos, Estrela
+- 200. Sol de América (Paraguai): 3 títulos, Estrela
+- 201. Bahia (Brasil): 2 títulos, Estrela
+- 202. Estudiantil Porteño (Argentina): 2 títulos, Estrela
+- 203. FC Viktoria 1889 Berlin (Alemanha): 2 títulos, Estrela
+- 204. Ferro Carril Oeste (Argentina): 2 títulos, Estrela
+- 205. Heracles (Holanda): 2 títulos, Estrela
+- 206. Hertha BSC (Alemanha): 2 títulos, Estrela
+- 207. Porteño (Argentina): 2 títulos, Estrela
+- 208. Quilmes (Argentina): 2 títulos, Estrela
+- 209. Sportivo Luqueño (Paraguai): 2 títulos, Estrela
+- 210. Tersana (Egito): 7 títulos, Estrela
+- 211. Boavista (Portugal): 6 títulos, Estrela
+- 212. West Bromwich Albion (Inglaterra): 6 títulos, Estrela
+- 213. Auxerre (França): 5 títulos, Estrela
+- 214. Gent (Bélgica): 5 títulos, Estrela
+- 215. Quick Den Haag (Holanda): 5 títulos, Estrela
+- 216. Sampdoria (Itália): 5 títulos, Estrela
+- 217. Sheffield United (Inglaterra): 5 títulos, Estrela
+- 218. Al Mokawloon Al Arab (Egito): 4 títulos, Estrela
+- 219. Belenenses (Portugal): 4 títulos, Estrela
+- 220. FC Twente (Holanda): 4 títulos, Estrela
+- 221. Real Betis (Espanha): 4 títulos, Estrela
+- 222. Strasbourg (França): 4 títulos, Estrela
+- 223. 1860 Munich (Alemanha): 3 títulos, Estrela
+- 224. Deportivo La Coruña (Espanha): 3 títulos, Estrela
+- 225. Fortuna Düsseldorf (Alemanha): 3 títulos, Estrela
+- 226. Haarlem (Holanda): 3 títulos, Estrela
+- 227. Karlsruher SC (Alemanha): 3 títulos, Estrela
+- 228. Liverpool (Uruguai): 3 títulos, Estrela
+- 229. Montpellier (França): 3 títulos, Estrela
+- 230. Olympic Club (Egito): 3 títulos, Estrela
+- 231. Al-Wehda (Arábia Saudita): 2 títulos, Estrela
+- 232. CA Paris (França): 2 títulos, Estrela
+- 233. Club Français (França): 2 títulos, Estrela
+- 234. FC Eindhoven (Holanda): 2 títulos, Estrela
+- 235. Leicester City (Inglaterra): 2 títulos, Estrela
+- 236. Lens (França): 2 títulos, Estrela
+- 237. Morelia (México): 2 títulos, Estrela
+- 238. NAC Breda (Holanda): 2 títulos, Estrela
+- 239. Rapid Wien (Alemanha): 2 títulos, Estrela
+- 240. Real Club España (México): 2 títulos, Estrela
+- 241. Rot-Weiss Essen (Alemanha): 2 títulos, Estrela
+- 242. Sport (Brasil): 2 títulos, Estrela
+- 243. Tampico (México): 2 títulos, Estrela
+- 244. VfL Wolfsburg (Alemanha): 2 títulos, Estrela
+- 245. Al Ittihad Alexandria (Egito): 6 títulos, Estrela
+- 246. Real Zaragoza (Espanha): 6 títulos, Estrela
+- 247. Red Star (França): 5 títulos, Estrela
+- 248. Wanderers F.C. (Inglaterra): 5 títulos, Estrela
+- 249. Bolton Wanderers (Inglaterra): 4 títulos, Estrela
+- 250. Espanyol (Espanha): 4 títulos, Estrela
+- 251. Jeonnam Dragons (Coreia do Sul): 4 títulos, Estrela
+- 252. Real Unión (Espanha): 3 títulos, Estrela
+- 253. Rennes (França): 3 títulos, Estrela
+- 254. SC Braga (Portugal): 3 títulos, Estrela
+- 255. Utrecht (Holanda): 3 títulos, Estrela
+- 256. Vitória de Setúbal (Portugal): 3 títulos, Estrela
+- 257. West Ham United (Inglaterra): 3 títulos, Estrela
+- 258. Académica (Portugal): 2 títulos, Estrela
+- 259. Bury (Inglaterra): 2 títulos, Estrela
+- 260. CASG Paris (França): 2 títulos, Estrela
+- 261. DFC (Holanda): 2 títulos, Estrela
+- 262. ENPPI (Egito): 2 títulos, Estrela
+- 263. Fortuna'54 (Holanda): 2 títulos, Estrela
+- 264. Guingamp (França): 2 títulos, Estrela
+- 265. Haras El Hodoud (Egito): 2 títulos, Estrela
+- 266. KSC Lokeren (Bélgica): 2 títulos, Estrela
+- 267. Metz (França): 2 títulos, Estrela
+- 268. Moctezuma (México): 2 títulos, Estrela
+- 269. Old Etonians (Inglaterra): 2 títulos, Estrela
+- 270. RB Leipzig (Alemanha): 2 títulos, Estrela
+- 271. Roda JC (Holanda): 2 títulos, Estrela
+- 272. SV Thor Waterschei (Bélgica): 2 títulos, Estrela
+- 273. Sedan (França): 2 títulos, Estrela
+- 274. VOC Rotterdam (Holanda): 2 títulos, Estrela
+- 275. Wageningen (Holanda): 2 títulos, Estrela
+- 276. Zulte Waregem (Bélgica): 2 títulos, Estrela
+- 277. Chapecoense (Brasil): 1 títulos, Coadjuvante
+- 278. Defensa y Justicia (Argentina): 1 títulos, Coadjuvante
+- 279. Villarreal (Espanha): 1 títulos, Coadjuvante
+- 280. Al-Fateh (Arábia Saudita): 1 títulos, Coadjuvante
+- 281. Asturias (México): 1 títulos, Coadjuvante
+- 282. Atlético Bucaramanga (Colômbia): 1 títulos, Coadjuvante
+- 283. Aucas (Equador): 1 títulos, Coadjuvante
+- 284. BVV (Holanda): 1 títulos, Coadjuvante
+- 285. Banfield (Argentina): 1 títulos, Coadjuvante
+- 286. Be Quick (Holanda): 1 títulos, Coadjuvante
+- 287. Belgrano (Argentina): 1 títulos, Coadjuvante
+- 288. Bella Vista (Uruguai): 1 títulos, Coadjuvante
+- 289. Boyacá Chicó (Colômbia): 1 títulos, Coadjuvante
+- 290. CO Roubaix-Tourcoing (França): 1 títulos, Coadjuvante
+- 291. Cagliari (Itália): 1 títulos, Coadjuvante
+- 292. Casale (Itália): 1 títulos, Coadjuvante
+- 293. Central Español (Uruguai): 1 títulos, Coadjuvante
+- 294. Chacarita Juniors (Argentina): 1 títulos, Coadjuvante
+- 295. Coritiba (Brasil): 1 títulos, Coadjuvante
+- 296. Cúcuta Deportivo (Colômbia): 1 títulos, Coadjuvante
+- 297. DOS (Holanda): 1 títulos, Coadjuvante
+- 298. DWS (Holanda): 1 títulos, Coadjuvante
+- 299. De Volewijckers (Holanda): 1 títulos, Coadjuvante
+- 300. Delfín (Equador): 1 títulos, Coadjuvante
+- 301. Deportes Quindío (Colômbia): 1 títulos, Coadjuvante
+- 302. Deportivo Cuenca (Equador): 1 títulos, Coadjuvante
+- 303. Deportivo Pasto (Colômbia): 1 títulos, Coadjuvante
+- 304. Deportivo Pereira (Colômbia): 1 títulos, Coadjuvante
+- 305. Dock Sud (Argentina): 1 títulos, Coadjuvante
+- 306. Eintracht Braunschweig (Alemanha): 1 títulos, Coadjuvante
+- 307. Everest (Equador): 1 títulos, Coadjuvante
+- 308. Freiburger FC (Alemanha): 1 títulos, Coadjuvante
+- 309. Gallia Club Paris (França): 1 títulos, Coadjuvante
+- 310. Ghazl El Mahalla (Egito): 1 títulos, Coadjuvante
+- 311. Gimnasia y Esgrima (Argentina): 1 títulos, Coadjuvante
+- 312. Guarani (Brasil): 1 títulos, Coadjuvante
+- 313. Hallelujah FC (Coreia do Sul): 1 títulos, Coadjuvante
+- 314. Hellas Verona (Itália): 1 títulos, Coadjuvante
+- 315. Holstein Kiel (Alemanha): 1 títulos, Coadjuvante
+- 316. Jeju United (Coreia do Sul): 1 títulos, Coadjuvante
+- 317. Karlsruher FV (Alemanha): 1 títulos, Coadjuvante
+- 318. Limburgia (Holanda): 1 títulos, Coadjuvante
+- 319. Lomas Academy (Argentina): 1 títulos, Coadjuvante
+- 320. Marte (México): 1 títulos, Coadjuvante
+- 321. Novese (Itália): 1 títulos, Coadjuvante
+- 322. Obilić (Sérvia): 1 títulos, Coadjuvante
+- 323. Old Caledonians (Argentina): 1 títulos, Coadjuvante
+- 324. Olmedo (Equador): 1 títulos, Coadjuvante
+- 325. Oro (México): 1 títulos, Coadjuvante
+- 326. Platense (Argentina): 1 títulos, Coadjuvante
+- 327. Presidente Hayes (Paraguai): 1 títulos, Coadjuvante
+- 328. Progreso (Uruguai): 1 títulos, Coadjuvante
+- 329. RWD Molenbeek (Bélgica): 1 títulos, Coadjuvante
+- 330. Rampla Juniors (Uruguai): 1 títulos, Coadjuvante
+- 331. Rapid JC (Holanda): 1 títulos, Coadjuvante
+- 332. Rouen (França): 1 títulos, Coadjuvante
+- 333. SC Enschede (Holanda): 1 títulos, Coadjuvante
+- 334. SVV (Holanda): 1 títulos, Coadjuvante
+- 335. Saint-Raphaël (França): 1 títulos, Coadjuvante
+- 336. SpVg Blau-Weiß 90 Berlin (Alemanha): 1 títulos, Coadjuvante
+- 337. Sportivo Barracas (Argentina): 1 títulos, Coadjuvante
+- 338. St. Andrew's (Argentina): 1 títulos, Coadjuvante
+- 339. Stade Français (França): 1 títulos, Coadjuvante
+- 340. Tecos UAG (México): 1 títulos, Coadjuvante
+- 341. Tijuana (México): 1 títulos, Coadjuvante
+- 342. US Tourcoing (França): 1 títulos, Coadjuvante
+- 343. Unión Magdalena (Colômbia): 1 títulos, Coadjuvante
+- 344. VV Concordia (Holanda): 1 títulos, Coadjuvante
+- 345. VfR Mannheim (Alemanha): 1 títulos, Coadjuvante
+- 346. Al Masry (Egito): 1 títulos, Coadjuvante
+- 347. Al Teram (Egito): 1 títulos, Coadjuvante
+- 348. Al-Faisaly (Arábia Saudita): 1 títulos, Coadjuvante
+- 349. Al-Fayha (Arábia Saudita): 1 títulos, Coadjuvante
+- 350. Al-Taawoun (Arábia Saudita): 1 títulos, Coadjuvante
+- 351. Arenas Club (Espanha): 1 títulos, Coadjuvante
+- 352. Barnsley (Inglaterra): 1 títulos, Coadjuvante
+- 353. Bastia (França): 1 títulos, Coadjuvante
+- 354. Beira-Mar (Portugal): 1 títulos, Coadjuvante
+- 355. Blackburn Olympic (Inglaterra): 1 títulos, Coadjuvante
+- 356. Blackpool (Inglaterra): 1 títulos, Coadjuvante
+- 357. Boca Juniors de Cali (Colômbia): 1 títulos, Coadjuvante
+- 358. Bradford City (Inglaterra): 1 títulos, Coadjuvante
+- 359. CVV (Holanda): 1 títulos, Coadjuvante
+- 360. Cannes (França): 1 títulos, Coadjuvante
+- 361. Cardiff City (Inglaterra): 1 títulos, Coadjuvante
+- 362. Central Córdoba (Argentina): 1 títulos, Coadjuvante
+- 363. Charlton Athletic (Inglaterra): 1 títulos, Coadjuvante
+- 364. Clapham Rovers (Inglaterra): 1 títulos, Coadjuvante
+- 365. Club Ciclista (Espanha): 1 títulos, Coadjuvante
+- 366. Colón (Argentina): 1 títulos, Coadjuvante
+- 367. Concordia (Holanda): 1 títulos, Coadjuvante
+- 368. Coventry City (Inglaterra): 1 títulos, Coadjuvante
+- 369. Criciúma (Brasil): 1 títulos, Coadjuvante
+- 370. Crystal Palace (Inglaterra): 1 títulos, Coadjuvante
+- 371. Daegu FC (Coreia do Sul): 1 títulos, Coadjuvante
+- 372. Daejeon Citizen (Coreia do Sul): 1 títulos, Coadjuvante
+- 373. Desportivo das Aves (Portugal): 1 títulos, Coadjuvante
+- 374. Dorados de Sinaloa (México): 1 títulos, Coadjuvante
+- 375. El Qanah (Egito): 1 títulos, Coadjuvante
+- 376. Estrela da Amadora (Portugal): 1 títulos, Coadjuvante
+- 377. Excelsior Roubaix (França): 1 títulos, Coadjuvante
+- 378. FC Groningen (Holanda): 1 títulos, Coadjuvante
+- 379. First Vienna (Alemanha): 1 títulos, Coadjuvante
+- 380. General Caballero (Paraguai): 1 títulos, Coadjuvante
+- 381. Germinal Beerschot (Bélgica): 1 títulos, Coadjuvante
+- 382. Germinal Ekeren (Bélgica): 1 títulos, Coadjuvante
+- 383. Heerenveen (Holanda): 1 títulos, Coadjuvante
+- 384. Independiente Rivadavia (Argentina): 1 títulos, Coadjuvante
+- 385. Jagodina (Sérvia): 1 títulos, Coadjuvante
+- 386. Juventude (Brasil): 1 títulos, Coadjuvante
+- 387. KFC Uerdingen 05 (Alemanha): 1 títulos, Coadjuvante
+- 388. KSV Waregem (Bélgica): 1 títulos, Coadjuvante
+- 389. KVC Westerlo (Bélgica): 1 títulos, Coadjuvante
+- 390. Kickers Offenbach (Alemanha): 1 títulos, Coadjuvante
+- 391. LONGA (Holanda): 1 títulos, Coadjuvante
+- 392. La Equidad (Colômbia): 1 títulos, Coadjuvante
+- 393. La Louvière (Bélgica): 1 títulos, Coadjuvante
+- 394. Leixões (Portugal): 1 títulos, Coadjuvante
+- 395. Lorient (França): 1 títulos, Coadjuvante
+- 396. Mallorca (Espanha): 1 títulos, Coadjuvante
+- 397. Nancy (França): 1 títulos, Coadjuvante
+- 398. Nancy-Lorraine (França): 1 títulos, Coadjuvante
+- 399. Notts County (Inglaterra): 1 títulos, Coadjuvante
+- 400. Old Carthusians (Inglaterra): 1 títulos, Coadjuvante
+- 401. Olympique de Paris (França): 1 títulos, Coadjuvante
+- 402. Oxford University (Inglaterra): 1 títulos, Coadjuvante
+- 403. PEC Zwolle (Holanda): 1 títulos, Coadjuvante
+- 404. Patronato (Argentina): 1 títulos, Coadjuvante
+- 405. Paulista (Brasil): 1 títulos, Coadjuvante
+- 406. Querétaro (México): 1 títulos, Coadjuvante
+- 407. Quick 1888 (Holanda): 1 títulos, Coadjuvante
+- 408. Racing Tournai (Bélgica): 1 títulos, Coadjuvante
+- 409. Racing de Irún (Espanha): 1 títulos, Coadjuvante
+- 410. Roermond (Holanda): 1 títulos, Coadjuvante
+- 411. Royal Engineers (Inglaterra): 1 títulos, Coadjuvante
+- 412. SAND Subotica (Sérvia): 1 títulos, Coadjuvante
+- 413. Santo André (Brasil): 1 títulos, Coadjuvante
+- 414. Schoten (Holanda): 1 títulos, Coadjuvante
+- 415. Schwarz-Weiss Essen (Alemanha): 1 títulos, Coadjuvante
+- 416. Smederevo (Sérvia): 1 títulos, Coadjuvante
+- 417. Southampton (Inglaterra): 1 títulos, Coadjuvante
+- 418. Sportivo Ameliano (Paraguai): 1 títulos, Coadjuvante
+- 419. Tigre (Argentina): 1 títulos, Coadjuvante
+- 420. Torreense (Portugal): 1 títulos, Coadjuvante
+- 421. Toulouse (França): 1 títulos, Coadjuvante
+- 422. Toulouse (1937) (França): 1 títulos, Coadjuvante
+- 423. Universidad Católica (Equador): 1 títulos, Coadjuvante
+- 424. VSV (Holanda): 1 títulos, Coadjuvante
+- 425. VUC Den Haag (Holanda): 1 títulos, Coadjuvante
+- 426. VVV (Holanda): 1 títulos, Coadjuvante
+- 427. Vado (Itália): 1 títulos, Coadjuvante
+- 428. Velocitas Breda (Holanda): 1 títulos, Coadjuvante
+- 429. Velocitas Groningen (Holanda): 1 títulos, Coadjuvante
+- 430. Venezia (Itália): 1 títulos, Coadjuvante
+- 431. Vicenza (Itália): 1 títulos, Coadjuvante
+- 432. Vitesse (Holanda): 1 títulos, Coadjuvante
+- 433. Vitória de Guimarães (Portugal): 1 títulos, Coadjuvante
+- 434. Wigan Athletic (Inglaterra): 1 títulos, Coadjuvante
+- 435. Wimbledon (Inglaterra): 1 títulos, Coadjuvante
+- 436. ZFC (Holanda): 1 títulos, Coadjuvante
+- 437. Čukarički (Sérvia): 1 títulos, Coadjuvante
+- 438. Železnik (Sérvia): 1 títulos, Coadjuvante
+- 439. Atlético Huila (Colômbia): 0 títulos, Presente
+- 440. Bragantino (Brasil): 0 títulos, Presente
+- 441. Celta de Vigo (Espanha): 0 títulos, Presente
+- 442. Cortuluá (Colômbia): 0 títulos, Presente
+- 443. Envigado (Colômbia): 0 títulos, Presente
+- 444. Fortaleza (Brasil): 0 títulos, Presente
+- 445. Fulham (Inglaterra): 0 títulos, Presente
+- 446. Goiás (Brasil): 0 títulos, Presente
+- 447. Levante (Espanha): 0 títulos, Presente
+- 448. Náutico (Brasil): 0 títulos, Presente
+- 449. Osasuna (Espanha): 0 títulos, Presente
+- 450. Sporting de Gijón (Espanha): 0 títulos, Presente
+- 451. Vitória (Brasil): 0 títulos, Presente
