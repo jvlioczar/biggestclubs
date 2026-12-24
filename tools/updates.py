@@ -6,7 +6,7 @@ Argentina's cup column adds the Copa de la Superliga (2019) and the Copa de la L
 Mexico counts the professional era only (cup since 1942-43, league since 1943-44), Egypt leaves out the Sultan Hussein Cup, the league cup and the extinct African cups, South Korea counts the professional league (since 1983) and the Korea Cup (since 1996).
 Saudi continental titles add the AFC Champions League to the Arab Club Champions Cup.
 Saudi league and cup both follow the federation's 2025 review, which moved early King's Cups (1957-1965 and 1970-1975) to the league.
-El Nacional has one Copa Ecuador (2024): the federation does not link the 1970 three-club tournament to the current cup.
+El Nacional has two Copa Ecuador titles (1970 and 2024), as in the Wikipedia and RSSSF tables. The 1970 tournament had three clubs and one match was never played; part of the press counts only the editions since 2018.
 Fields: m world, c continental, l second continental, n league, k cup. "+" adds a club missing from the sheet."""
 
 UPDATES = {
@@ -24,7 +24,7 @@ UPDATES = {
     "uy": {"Peñarol": dict(n=53, k=3), "Nacional": dict(n=50, k=6), "Defensor Sporting": dict(k=3)},
     "co": {"Atlético Nacional": dict(l=0, n=18, k=8), "Junior": dict(n=12), "Santa Fe": dict(n=11), "Once Caldas": dict(k=1), "Deportivo Cali": dict(k=1)},
     "py": {"Olimpia": dict(n=49), "Cerro Porteño": dict(n=35), "Libertad": dict(n=26, k=3), "+General Caballero": dict(k=1), "Sol de América": dict(k=1)},
-    "ec": {"LDU": dict(n=13), "Independiente del Valle": dict(n=3, k=2), "El Nacional": dict(k=1), "+Universidad Católica": dict(k=1)},
+    "ec": {"LDU": dict(n=13), "Independiente del Valle": dict(n=3, k=2), "El Nacional": dict(k=2), "+Universidad Católica": dict(k=1)},
     "sa": {"Al-Hilal": dict(c=6, n=21, k=10), "Al-Shabab": dict(l=2), "Al-Ahli": dict(c=3, n=9, k=8), "Al-Nassr": dict(n=11, k=5), "Al-Ittihad": dict(c=3, n=14, k=6), "Al-Wehda": dict(n=1, k=1)},
     "be": {"Club Brugge": dict(n=20, k=12), "Union SG": dict(n=12, k=4)},
     "rs": {"Red Star Belgrade": dict(n=37, k=30), "+Partizan": dict(n=27, k=16), "+OFK Beograd": dict(n=5, k=5), "+Vojvodina": dict(n=2, k=2),
